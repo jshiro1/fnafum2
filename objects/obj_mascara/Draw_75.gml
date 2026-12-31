@@ -20,7 +20,7 @@ with (obj_oficina) {
         var cx = lerp(835 - camera_get_view_x(view_camera[0]), w * 0.5, k);
         var cy = lerp(690, h * 0.5, k);
 
-        if (sprite_exists(spr)) {
+        if (sprite_exists(spr) && (other.p > 0 || !sprite_exists(asset_get_index("spr_bg_oficina_mascara")))) {
             var tono = merge_color(make_color_rgb(170, 135, 125), c_white, k);
             draw_sprite_stretched_ext(spr, 0, cx - mw / 2, cy - mh / 2, mw, mh, tono, 1);
         }

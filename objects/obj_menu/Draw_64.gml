@@ -3,9 +3,10 @@ draw_set_color(c_black);
 draw_rectangle(0, 0, 1024, 768, false);
 draw_set_color(c_white);
 
+// logo
 if (estado == 0) {
     draw_rectangle(0, 0, 1024, 768, false);
-    draw_set_alpha(clamp(min(t / seg, (seg * 4 - t) / seg), 0, 1));
+    draw_set_alpha(clamp(min(t / seg, (seg * 6 - t) / seg), 0, 1));
     draw_set_color(c_black);
     draw_set_halign(fa_center);
     draw_text_transformed(512, 340, "SHIRO GAMES", 5, 5, 0);
@@ -14,12 +15,14 @@ if (estado == 0) {
     exit;
 }
 
-if (estado == 1 || estado == 4) {
+// carga antes de la noche
+if (estado == 4) {
     var puntos = string_repeat(".", 1 + ((t div 20) mod 3));
     draw_text_transformed(840, 710, "Loading" + puntos, 2, 2, 0);
     exit;
 }
 
+// advertencias
 if (estado == 2) {
     draw_set_alpha(min(1, t / seg));
     draw_set_halign(fa_center);
@@ -31,6 +34,7 @@ if (estado == 2) {
     exit;
 }
 
+// menu principal
 var spr = asset_get_index("spr_menu");
 if (sprite_exists(spr)) draw_sprite_stretched_ext(spr, 0, 0, 0, 1024, 768, c_white, 0.35);
 

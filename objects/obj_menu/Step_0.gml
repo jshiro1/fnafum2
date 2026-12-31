@@ -1,18 +1,16 @@
 t++;
 var clic = mouse_check_button_pressed(mb_left);
 
+// logo SHIRO GAMES -> directo a las advertencias
 if (estado == 0) {
-    if (t >= seg * 4 || clic) { estado = 1; t = 0; }
-    exit;
-}
-if (estado == 1) {
-    if (t >= seg * 2) { estado = 2; t = 0; }
+    if (t >= seg * 6 || (clic && t > 10)) { estado = 2; t = 0; }
     exit;
 }
 if (estado == 2) {
     if (t >= seg * 4 || (clic && t > 10)) { estado = 3; t = 0; }
     exit;
 }
+// carga antes de empezar la noche
 if (estado == 4) {
     if (t >= seg * 2) room_goto(Room1);
     exit;
