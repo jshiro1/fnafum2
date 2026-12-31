@@ -1,0 +1,1 @@
+with (obj_oficina) mascara = other.estado_mascara;
