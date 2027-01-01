@@ -19,7 +19,6 @@
   },
   "name":"fnafum2",
   "resources":[
-    {"id":{"name":"obj_cerca","path":"objects/obj_cerca/obj_cerca.yy",},},
     {"id":{"name":"obj_ciclo","path":"objects/obj_ciclo/obj_ciclo.yy",},},
     {"id":{"name":"obj_mascara","path":"objects/obj_mascara/obj_mascara.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
