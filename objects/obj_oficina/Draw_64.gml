@@ -31,7 +31,8 @@ for (var i = 0; i < array_length(enemigos); i++) {
     } else {
         ver = e.dentro && (e.clave != "gs" || linterna);
     }
-    if (ver) array_push(visibles, e);
+  if (!camaras && e.clave == "sw" && sprite_exists(asset_get_index("spr_escena_oficina_sw"))) ver = false;
+if (ver) array_push(visibles, e);
 }
 
 if (camaras) {
@@ -41,6 +42,17 @@ if (camaras) {
     var con_oguri = asset_get_index("spr_bg_cam7_oguri");
     if (camara_actual == 6 && sprite_exists(con_oguri) && instance_exists(obj_oguri) && obj_oguri.estado == 0) {
         fondo = con_oguri;
+    }
+
+    // CAM 04: Special Week con el trofeo
+    var escena_sw = asset_get_index("spr_escena_cam4_sw");
+    if (camara_actual == 3 && sprite_exists(escena_sw)) {
+        for (var i = array_length(visibles) - 1; i >= 0; i--) {
+            if (visibles[i].clave == "sw") {
+                fondo = escena_sw;
+                array_delete(visibles, i, 1);
+            }
+        }
     }
 
     // CAM 11: escena de Tachyon segun su fase

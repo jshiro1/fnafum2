@@ -55,6 +55,8 @@
     {"id":{"name":"spr_escena_cam11_fase3","path":"sprites/spr_escena_cam11_fase3/spr_escena_cam11_fase3.yy",},},
     {"id":{"name":"spr_escena_cam11_fase4","path":"sprites/spr_escena_cam11_fase4/spr_escena_cam11_fase4.yy",},},
     {"id":{"name":"spr_escena_cam11_fase5","path":"sprites/spr_escena_cam11_fase5/spr_escena_cam11_fase5.yy",},},
+    {"id":{"name":"spr_escena_cam4_sw","path":"sprites/spr_escena_cam4_sw/spr_escena_cam4_sw.yy",},},
+    {"id":{"name":"spr_escena_oficina_sw","path":"sprites/spr_escena_oficina_sw/spr_escena_oficina_sw.yy",},},
     {"id":{"name":"spr_mascara_dentro","path":"sprites/spr_mascara_dentro/spr_mascara_dentro.yy",},},
     {"id":{"name":"spr_mascara","path":"sprites/spr_mascara/spr_mascara.yy",},},
     {"id":{"name":"spr_oguri_hambre","path":"sprites/spr_oguri_hambre/spr_oguri_hambre.yy",},},
